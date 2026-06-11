@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <title>期末實作2 - 換圖功能</title>
+    <meta charset="utf-8">
+    <script>
+        function changeImg() {
+            
+            var oldImg = document.getElementsByTagName("img")[0];
+            var parent = oldImg.parentElement;
+
+            
+            var newImg = document.createElement("img");
+            newImg.setAttribute("src", "img/2.jpg");
+            newImg.setAttribute("width", "300");
+            newImg.setAttribute("height", "200");
+
+            
+            parent.appendChild(newImg);
+
+            
+            parent.removeChild(oldImg);
+        }
+    </script>
+</head>
+<body>
+    
+    <div id="img-container">
+        <img src="img/1.jpg" width="300" height="200">
+    </div>
+    <div>
+        <input type="submit" value="換圖片" onclick="changeImg()">
+    </div>
+</body>
+</html>
